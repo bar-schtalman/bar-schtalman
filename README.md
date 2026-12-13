@@ -1,23 +1,14 @@
-### Hi there! 👋 I’m Bar Schtalman, BSc in Computer Science and Math .Passionate about problem-solving, algorithms, and creating meaningful software. Let’s keep coding and learning together!
-### Languages and Tools:
-<img align="left" alt="c" width="45px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/C_Programming_Language.svg/695px-C_Programming_Language.svg.png" />
-<img align="left" alt="c++" width="45px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/ISO_C%2B%2B_Logo.svg/1200px-ISO_C%2B%2B_Logo.svg.png" />
-<img align="left" alt="java" width="45px" src="https://dev.java/assets/images/java-logo-vert-blk.png" />
-<img align="left" alt="python" width="45px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png" />
-<img align="left" alt="linux" width="45px" src="https://logopond.com/logos/764befce2161b53b5895108e1e8597d7.png" />
-<img align="left" alt="Android studio" width="70px" src="https://www.quantow.com/wp-content/uploads/2015/12/android-studio-logo.jpg" />
-<img align="left" alt="Visual Studio Code" width="45px" src="https://e7.pngegg.com/pngimages/910/226/png-clipart-visual-studio-2010-developpez-pour-le-web-avec-c-4-framework-entity-4-asp-net-4-silverlight-4-et-wcf-ria-services-logo-visual-basic-microsoft-visual-studio-visual-programming.png" />
-<!--
-**bar-schtalman/bar-schtalman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Hi, I'm Bar Schtalman 👋
 
-Here are some ideas to get you started:
+**Data & BI Analyst** working on analytics for a GenAI conversational agent: SQL on large datasets, Python and PySpark pipelines, dashboards, A/B testing and LLM evaluation.
+BSc in Computer Science & Mathematics, Ariel University.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Data & BI:** SQL · Teradata · Hive / Trino · Python · PySpark · Qlik Sense · Dataiku
+**AI:** LLM evaluation · Prompt engineering · OpenAI API
+**Engineering:** Java · Spring Boot · PostgreSQL · Docker · AWS · GitHub Actions
+
+#### Projects
+
+- **[CalendarGPT](https://github.com/bar-schtalman/CalenderChatGPT)**: natural-language calendar assistant. GPT detects the intent, and a Spring Boot backend acts on Google Calendar and Contacts. CI/CD with GitHub Actions, Docker and AWS.
+
+📫 [LinkedIn](https://www.linkedin.com/in/bar-schtalman)
